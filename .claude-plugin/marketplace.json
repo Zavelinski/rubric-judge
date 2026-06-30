@@ -1,0 +1,8 @@
+{
+  "name": "rubric-judge",
+  "owner": { "name": "Gabriel Zavelinski" },
+  "metadata": { "description": "Marketplace hosting the rubric-judge plugin." },
+  "plugins": [
+    { "name": "rubric-judge", "description": "Evaluate or compare outputs against an explicit rubric, scoring each criterion with evidence (LLM-as-judge), instead of a vibe looks-good.", "version": "0.1.0", "author": { "name": "Gabriel Zavelinski" }, "source": "./", "category": "testing", "homepage": "https://github.com/Zavelinski/rubric-judge" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "rubric-judge",
+  "version": "0.1.0",
+  "description": "Evaluate or compare outputs against an explicit rubric, scoring each criterion with evidence (LLM-as-judge), instead of a vibe looks-good.",
+  "author": { "name": "Gabriel Zavelinski" },
+  "homepage": "https://github.com/Zavelinski/rubric-judge",
+  "repository": "https://github.com/Zavelinski/rubric-judge",
+  "license": "MIT",
+  "keywords": ["claude-code","claude-code-skill","claude-code-plugin","claude","anthropic","ai-agents","evaluation","llm-as-judge","rubric","skill"]
+}
